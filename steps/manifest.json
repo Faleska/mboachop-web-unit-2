@@ -1,0 +1,15 @@
+{
+  "00": [".gitignore", "README.md", "index.html", "package-lock.json", "package.json", "public/data/chez-maman-suzanne.json", "public/menu.css", "public/menu.html", "scripts/ssr.ts", "src/checkpoints/dev-server.ts", "src/checkpoints/helpers.ts", "src/checkpoints/unit1/step01-toolchain.test.ts", "src/checkpoints/unit1/step02-data.test.ts", "src/checkpoints/unit1/step03-mpa.test.ts", "src/checkpoints/unit1/step04-crp.test.ts", "src/checkpoints/unit1/step05-event-loop.test.ts", "src/checkpoints/unit1/step06-long-task.test.ts", "src/checkpoints/unit1/step07-fetch.test.ts", "src/checkpoints/unit1/step08-main.test.ts", "src/checkpoints/unit1/step08-render.test.ts", "src/checkpoints/unit1/step09-inspect.test.ts", "src/checkpoints/unit1/step10-ssr.test.ts", "src/checkpoints/unit1/step11-compare.test.ts", "src/checkpoints/unit1/step12-git.test.ts", "src/lab/event-loop.ts", "src/lab/long-task.ts", "src/lib/crp.ts", "src/lib/load-menu.ts", "src/lib/menu.ts", "src/lib/money.ts", "src/lib/request-log.ts", "src/lib/text.ts", "src/main.ts", "src/menu/render-dom.ts", "src/menu/render-html.ts", "src/setupTests.ts", "tsconfig.json", "vite.config.ts"],
+  "01": ["package.json", "package-lock.json", "README.md", "public/data/products.json", "public/data/orders.json", "public/data/vendors.json", "src/checkpoints/unit2/data.ts", "src/checkpoints/unit2/step01-setup.test.ts"],
+  "02": ["src/lab/recap.ts", "src/checkpoints/unit2/step02-recap.test.ts"],
+  "03": ["src/model/catalogue.ts", "src/checkpoints/unit2/step03-catalogue.test.ts"],
+  "04": ["src/model/orders.ts", "src/checkpoints/unit2/seed.ts", "src/checkpoints/unit2/step04-orders.test.ts"],
+  "05": ["src/model/guards.ts", "src/checkpoints/unit2/step05-guards.test.ts"],
+  "06": ["src/model/schemas.ts", "scripts/check-seed.ts", "src/checkpoints/unit2/step06-schemas.test.ts"],
+  "07": ["src/lib/fetch-json.ts", "src/checkpoints/unit2/fake-fetch.ts", "src/checkpoints/unit2/step07-fetch-json.test.ts"],
+  "08": ["src/lib/load-shop.ts", "src/checkpoints/unit2/step08-load-shop.test.ts"],
+  "09": ["src/model/status.ts", "src/checkpoints/unit2/step09-status.test.ts"],
+  "10": ["src/basket/basket.ts", "src/checkpoints/unit2/step10-basket.test.ts"],
+  "11": ["src/basket/totals.ts", "src/lib/money.ts", "src/checkpoints/unit2/step11-totals.test.ts"],
+  "12": ["src/checkpoints/unit2/property.ts", "src/checkpoints/unit2/step12-properties.test.ts"]
+}
